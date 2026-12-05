@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, "Microsoft YaHei", sans-serif;
+  line-height: 1.65;
+  color: #172820;
+  background: #f7f9f5;
+}
+
+main {
+  width: min(47rem, calc(100% - 2.5rem));
+  margin: clamp(2rem, 8vw, 6rem) auto;
+}
+
+header, section { margin-block: 2rem; }
+h1, h2, p { margin-block: 0 .6rem; }
+h1 { font-size: clamp(1.8rem, 5vw, 3.2rem); line-height: 1.2; }
+h2 { font-size: clamp(1.25rem, 3.5vw, 1.55rem); }
+a { color: #145b3f; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid #144d38; outline-offset: 4px; }
+.course-code { color: #3d6554; font-weight: 650; }
+.featured {
+  padding: clamp(1.2rem, 5vw, 2rem);
+  border: 1px solid #c7dccc;
+  border-radius: 1rem;
+  background: #eaf3e9;
+}
+.button {
+  display: inline-block;
+  margin-top: .6rem;
+  padding: .55rem 1rem;
+  border-radius: .5rem;
+  color: #fff;
+  background: #195b40;
+  font-weight: 650;
+  text-decoration: none;
+}
+.button:hover { background: #114932; }
+.links { padding-inline-start: 1.25rem; }
+.links li + li { margin-block-start: .65rem; }
